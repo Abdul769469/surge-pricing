@@ -6,8 +6,7 @@ An AI-powered surge pricing prediction system that estimates percentage price in
 
 ## 🚀 Live Demo
 Coming soon after deployment on Render.
-
----
+https://surge-pricing.onrender.com/api/health
 
 ## 📌 Project Overview
 
