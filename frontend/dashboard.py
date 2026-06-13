@@ -12,7 +12,7 @@ st.set_page_config(
     layout="wide"
 )
 
-API_BASE = "http://localhost:8000/api"
+API_BASE = "https://surge-pricing.onrender.com/api"
 
 # ── Helpers ──
 def get_weather(city):
