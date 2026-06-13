@@ -1,0 +1,20 @@
+# Virtual Environment
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+
+# Database
+*.sqlite3
+
+# ML Model artifacts
+backend/ml/artifacts/*.pkl
+backend/ml/artifacts/*.json
+
+# VS Code
+.vscode/
